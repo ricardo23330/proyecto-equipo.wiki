@@ -23,3 +23,5 @@ Un visor de ramas donde se pueden comparar los progresos realizados en las disti
 
 ¿Qué uso le daremos?
 En nuestra especialidad “Programación”, fuimos aprendiendo cosas y creando programas de código abierto, fomentando el software libre; es por eso que presentamos esta gran herramienta enfocada al crecimiento de proyectos comunitarios y libres.
+
+![](http://conociendogithub.readthedocs.io/en/latest/_images/proyecto-comunitario.jpg)
